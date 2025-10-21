@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/speech-to-text-app/static/css/main.4971074e.css",
+    "main.js": "/speech-to-text-app/static/js/main.3e270994.js",
+    "static/js/213.8972d8c8.chunk.js": "/speech-to-text-app/static/js/213.8972d8c8.chunk.js",
+    "static/js/455.580aa4ea.chunk.js": "/speech-to-text-app/static/js/455.580aa4ea.chunk.js",
+    "index.html": "/speech-to-text-app/index.html",
+    "main.4971074e.css.map": "/speech-to-text-app/static/css/main.4971074e.css.map",
+    "main.3e270994.js.map": "/speech-to-text-app/static/js/main.3e270994.js.map",
+    "213.8972d8c8.chunk.js.map": "/speech-to-text-app/static/js/213.8972d8c8.chunk.js.map",
+    "455.580aa4ea.chunk.js.map": "/speech-to-text-app/static/js/455.580aa4ea.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4971074e.css",
+    "static/js/main.3e270994.js"
+  ]
+}
